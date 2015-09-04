@@ -4,6 +4,8 @@ Welcome to the CoreAmstrad source code wiki!
 
 [CoreDocAmstradNotes](CoreDocAmstradNotes)
 
+[MiST FPGA](http://github.com/mist-devel/mist-board/wiki) - One Chip to Rule Them All
+
 # Introduction
 
 In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
