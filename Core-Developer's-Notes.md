@@ -1,12 +1,14 @@
-Welcome to the CoreAmstrad source code wiki!
+Welcome to CoreDocAmstrad - Core Developer's Notes !
+
+In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
+
+You'll find also the Amstrad MiST Core source code.
 
 [CoreDocAmstrad](http://github.com/mist-devel/mist-board/wiki/CoreDocAmstrad)
 
-[CoreDocAmstradNotes](CoreDocAmstradNotes)
-
 # Introduction
 
-In this wiki page, you'll find all the Amstrad MiST Core deploy strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
+In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
 
 Goto [MiST-board : CoreDocAmstrad](http://github.com/mist-devel/mist-board/wiki/CoreDocAmstrad) if you want to test final version of CoreAmstrad running on MiST-board platform (a final-user platform)
 
