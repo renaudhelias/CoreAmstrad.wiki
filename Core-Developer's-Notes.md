@@ -4,6 +4,7 @@ Welcome to Amstrad core for MiST-board : Core Developer's Notes !
 
 [CoreDocAmstrad](http://github.com/mist-devel/mist-board/wiki/CoreDocAmstrad)
 
+# Overview
 
 In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
 
