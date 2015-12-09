@@ -6,7 +6,7 @@ Welcome to the CoreAmstrad source code wiki!
 
 # Introduction
 
-In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
+In this wiki page, you'll find all the Amstrad MiST Core deploy strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
 
 Goto [MiST-board : CoreDocAmstrad](http://github.com/mist-devel/mist-board/wiki/CoreDocAmstrad) if you want to test final version of CoreAmstrad running on MiST-board platform (a final-user platform)
 
@@ -121,12 +121,3 @@ Now I can use my 16KB free RAM in VRAM double buffer. Reaching a full FGPAmstrad
 [http://github.com/renaudhelias/CoreAmstrad](http://github.com/renaudhelias/CoreAmstrad)
 
 Compiling OK in Quartus II 13.0 (Altera IDE), and a few in ISE Design Suite 14.7 (Xilinx IDE) - I have to report back some modifications from my deploy platform(Altera MiST-board) to my dev platform (Xilinx NEXYS4 from Digilent Inc.)
-
-## Future
-Next actions are same as FPGAmstrad's TODO-list.
-
-## Return
-  * A lot of games and demos were unlocked since I personalized the SDRAM controler, all about that will be reported back into FPGAmstrad project.
-  * PWM was greatly ameliorated during this deploy, all about that will be reported back into FPGAmstrad project.
-  * A small effort was done about interrupt cycles during this deploy, unlocking some demos, all about that will be reported back into FPGAmstrad project.
-  * This project do compile in Xilinx and in Altera, but some files have to be edited each time I switch. That has to be improved.
