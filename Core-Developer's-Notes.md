@@ -10,6 +10,8 @@ You'll find also the Amstrad MiST Core source code.
 
 In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
 
+You'll find also the Amstrad MiST Core source code.
+
 Goto [MiST-board : CoreDocAmstrad](http://github.com/mist-devel/mist-board/wiki/CoreDocAmstrad) if you want to test final version of CoreAmstrad running on MiST-board platform (a final-user platform)
 
 In FPGAmstrad's page http://www.cpcwiki.eu/index.php/FPGAmstrad, you'll find all about game bug localisation, and a TODO-list.
