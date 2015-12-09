@@ -1,4 +1,4 @@
-Welcome to CoreDocAmstrad - Core Developer's Notes !
+Welcome to Amstrad core for MiST-board : Core Developer's Notes !
 
 In this wiki page, you'll find all the Amstrad MiST Core development strategy : deployment of FPGAmstrad project on this lovely MiST-board final FPGA platform.
 
